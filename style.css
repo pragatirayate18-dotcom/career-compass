@@ -1,0 +1,170 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f8ff;
+}
+
+/* Navigation */
+
+nav{
+    background:#2563eb;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 60px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#FFD700;
+}
+
+/* Hero Section */
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:45px;
+    color:#1e3a8a;
+}
+
+.hero p{
+    font-size:22px;
+    margin:25px 0;
+    color:#444;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    font-size:20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1d4ed8;
+    transform:scale(1.05);
+}
+
+/* Cards */
+
+.features{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    margin:50px;
+}
+
+.card{
+    width:250px;
+    min-height:180px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+/* Quiz Questions */
+
+h3{
+    margin-top:35px;
+    margin-bottom:20px;
+    color:#1e3a8a;
+}
+
+input[type="radio"]{
+    margin-bottom:15px;
+}
+
+.hero{
+    line-height:1.8;
+}
+.hero h2{
+    color:#2563eb;
+    margin:20px 0;
+}
+
+.hero h3{
+    color:#1e3a8a;
+    margin-top:30px;
+}
+
+.hero p{
+    font-size:20px;
+    margin:12px 0;
+}
+
+button{
+    margin-top:20px;
+}
+input[type="radio"]{
+    margin-top:15px;
+    margin-right:8px;
+}
+
+label{
+    display:block;
+    margin:10px 0;
+    font-size:20px;
+}
+.question{
+    width:650px;
+    margin:35px auto;
+    text-align:left;
+}
+
+.question h3{
+    text-align:center;
+    margin-bottom:20px;
+    color:#1e3a8a;
+}
+
+.question label{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:20px;
+    margin:12px 0;
+    cursor:pointer;
+}
+
+.question input[type="radio"]{
+    margin:0;
+}
+
+button{
+    margin-top:30px;
+}

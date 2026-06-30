@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Result</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h2>🧭 Career Compass</h2>
+</nav>
+
+<section class="hero">
+
+    <h1>🎉 Your Career Result</h1>
+
+    <h2 id="personality"></h2>
+
+<h3>📚 Recommended Stream</h3>
+
+<p id="stream"></p>
+
+<h3>💼 Suggested Career Options</h3>
+
+<p id="careers"></p>
+
+    <h3>🌟 Skills You Should Develop</h3>
+
+    <p>✔ Problem Solving</p>
+    <p>✔ Communication</p>
+    <p>✔ Teamwork</p>
+    <p>✔ Continuous Learning</p>
+
+    <br>
+
+    <a href="roadmap.html">
+        <button>🛣 View Career Roadmap</button>
+    </a>
+
+</section>
+
+<script>
+document.getElementById("personality").innerHTML =
+localStorage.getItem("personality");
+
+document.getElementById("stream").innerHTML =
+localStorage.getItem("stream");
+
+document.getElementById("careers").innerHTML =
+localStorage.getItem("careers");
+</script>
+
+</body>
+</html>

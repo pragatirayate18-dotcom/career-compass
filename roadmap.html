@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Roadmap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h2>🧭 Career Compass</h2>
+</nav>
+
+<section class="hero">
+
+    <h1>🛣 Career Roadmap</h1>
+
+    <div id="roadmap"></div>
+
+    <br><br>
+
+    <a href="index.html">
+        <button>🏠 Back to Home</button>
+    </a>
+
+</section>
+
+<script>
+
+let personality = localStorage.getItem("personality");
+
+let roadmap = "";
+
+if(personality=="💡 The Innovator"){
+
+roadmap=`
+<h2>💻 Software Engineer Roadmap</h2>
+
+<p>🏫 Step 1: Pass 10th with good marks</p>
+<p>⬇️</p>
+
+<p>📚 Step 2: Choose Science (PCM)</p>
+<p>⬇️</p>
+
+<p>🎓 Step 3: Complete B.Tech / Computer Engineering</p>
+<p>⬇️</p>
+
+<p>💻 Step 4: Learn Programming (HTML, CSS, Java, Python)</p>
+<p>⬇️</p>
+
+<p>🏢 Step 5: Get Internship & Placement</p>
+<p>⬇️</p>
+
+<h2>🎉 Become a Software Engineer</h2>
+`;
+}
+
+else if(personality=="🎨 The Creator"){
+
+roadmap=`
+<h2>🎨 Graphic Designer Roadmap</h2>
+
+<p>🏫 Step 1: Complete 10th</p>
+<p>⬇️</p>
+
+<p>📚 Step 2: Choose Arts / Design</p>
+<p>⬇️</p>
+
+<p>🎓 Step 3: Learn Graphic Design / UI-UX</p>
+<p>⬇️</p>
+
+<p>🖌 Step 4: Build a Portfolio</p>
+<p>⬇️</p>
+
+<p>💼 Step 5: Work as Designer / Freelancer</p>
+<p>⬇️</p>
+
+<h2>🎉 Become a Graphic Designer</h2>
+`;
+}
+
+else if(personality=="👑 The Leader"){
+
+roadmap=`
+<h2>💼 Business Manager Roadmap</h2>
+
+<p>🏫 Step 1: Complete 10th</p>
+<p>⬇️</p>
+
+<p>📚 Step 2: Choose Commerce</p>
+<p>⬇️</p>
+
+<p>🎓 Step 3: Complete B.Com / BBA</p>
+<p>⬇️</p>
+
+<p>📈 Step 4: Learn Management & Marketing</p>
+<p>⬇️</p>
+
+<p>🏢 Step 5: Start Career or Business</p>
+<p>⬇️</p>
+
+<h2>🎉 Become a Business Manager</h2>
+`;
+}
+
+else{
+
+roadmap=`
+<h2>🔧 Mechanical Engineer Roadmap</h2>
+
+<p>🏫 Step 1: Complete 10th</p>
+<p>⬇️</p>
+
+<p>📚 Step 2: Choose Diploma / Science</p>
+<p>⬇️</p>
+
+<p>🎓 Step 3: Complete Engineering</p>
+<p>⬇️</p>
+
+<p>⚙ Step 4: Gain Practical Skills</p>
+<p>⬇️</p>
+
+<p>🏭 Step 5: Join Industry</p>
+<p>⬇️</p>
+
+<h2>🎉 Become a Mechanical Engineer</h2>
+`;
+}
+
+document.getElementById("roadmap").innerHTML = roadmap;
+
+</script>
+
+</body>
+</html>
